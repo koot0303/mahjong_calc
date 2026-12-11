@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic UI", "Meiryo", system-ui, -apple-system, sans-serif;
+  }
+}
+
+/* 雀卓風の落ち着いたラジアル背景 */
+.mahjong-felt-bg {
+  background-color: #0b1f18;
+  background-image:
+    radial-gradient(ellipse at top, rgba(16, 85, 62, 0.42) 0%, rgba(11, 31, 24, 0.92) 65%),
+    radial-gradient(circle at bottom right, rgba(217, 119, 6, 0.08) 0%, transparent 50%);
+}
+
+/* 牌ボタンの立体感 */
+.tile-card {
+  box-shadow:
+    0 2px 0 0 rgba(120, 113, 108, 0.85),
+    0 4px 8px rgba(0, 0, 0, 0.35);
+}
+
+.tile-card:active {
+  transform: translateY(1px);
+  box-shadow:
+    0 1px 0 0 rgba(120, 113, 108, 0.85),
+    0 2px 4px rgba(0, 0, 0, 0.3);
+}
